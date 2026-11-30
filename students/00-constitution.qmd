@@ -176,7 +176,7 @@ of three: a Product Manager, who is a second-year MBA, and two Associate Product
 undergraduate juniors or seniors. Everyone on the team builds. The Product Manager also has the
 final say on sprint priorities and reviews work before it ships.
 
-Builders enroll in one section of the course for 3 credits and give about 9 hours a week.
+Builders enroll in one section of the course for 3 credits and give about 10 hours a week.
 Professor Murff advises all three product teams, with a sprint review every two weeks.
 
 ## Foundry leadership
