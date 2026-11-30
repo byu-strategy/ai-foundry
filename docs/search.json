@@ -106,11 +106,11 @@
     ]
   },
   {
-    "objectID": "students/00-constitution.html#client-teams",
-    "href": "students/00-constitution.html#client-teams",
+    "objectID": "students/00-constitution.html#foundry-consulting",
+    "href": "students/00-constitution.html#foundry-consulting",
     "title": "Constitution and Operating Model",
-    "section": "Client teams",
-    "text": "Client teams\nA client team is two builder-consultants: an Engagement Lead, who is a second-year MBA, and an Associate, who is an undergraduate junior or senior. Both build and both consult, and the difference between the roles is small. The Engagement Lead also coordinates: they are the client’s main day-to-day contact, have the final say on sprint priorities, and give work a last review before the client sees it. The client relationship itself belongs to the Project Advisor.\nA client team works on one client engagement and nothing else. Keeping client teams busy with good client work is the Project Advisor’s job.\nEach team has a Project Advisor, a faculty member who finds the client, sets the scope and fee, meets with the team every week for sprint review and planning, and holds the standard of the work. The Engagement Success Guide sets out what clients expect and how a team works.\nWhat this means in practice:\n\nWho answers for what. The Project Advisor answers to the client. The Engagement Lead answers to the Project Advisor for the result. Each builder-consultant answers for their own work.\nDirect feedback. Teammates give feedback to each other first, in both directions.\nEscalation. When an issue cannot be resolved within the team, bring it to your Project Advisor, and then to Professor Murff.\nResetting teams. If a team does not work well together it can be recomposed. This is a normal operating mechanism, not a punishment.",
+    "section": "Foundry Consulting",
+    "text": "Foundry Consulting\nA Foundry Consulting team is two people: an Engagement Lead, who is a second-year MBA, and an Associate, who is an undergraduate junior or senior. Both build and both consult, and the difference between the roles is small. The Engagement Lead also coordinates: they are the client’s main day-to-day contact, have the final say on sprint priorities, and give work a last review before the client sees it. The client relationship itself belongs to the Project Advisor.\nA client team works on one client engagement and nothing else. Keeping client teams busy with good client work is the Project Advisor’s job.\nEach team has a Project Advisor, a faculty member who finds the client, sets the scope and fee, meets with the team every week for sprint review and planning, and holds the standard of the work. The Engagement Success Guide sets out what clients expect and how a team works.\nWhat this means in practice:\n\nWho answers for what. The Project Advisor answers to the client. The Engagement Lead answers to the Project Advisor for the result. Each team member answers for their own work.\nDirect feedback. Teammates give feedback to each other first, in both directions.\nEscalation. When an issue cannot be resolved within the team, bring it to your Project Advisor, and then to Professor Murff.\nResetting teams. If a team does not work well together it can be recomposed. This is a normal operating mechanism, not a punishment.",
     "crumbs": [
       "The AI Foundry",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Constitution and Operating Model</span>"
@@ -128,11 +128,11 @@
     ]
   },
   {
-    "objectID": "students/00-constitution.html#product-teams",
-    "href": "students/00-constitution.html#product-teams",
+    "objectID": "students/00-constitution.html#foundry-products",
+    "href": "students/00-constitution.html#foundry-products",
     "title": "Constitution and Operating Model",
-    "section": "Product teams",
-    "text": "Product teams\nBuilders build the Foundry’s own products, the ones it will run for years: the Learning Harness, the Foundry’s client delivery harness, and the AI Foundry website and app. Each product has a team of three: a Product Manager, who is a second-year MBA, and two Associate Product Managers, who are undergraduate juniors or seniors. Everyone on the team builds. The Product Manager also has the final say on sprint priorities and reviews work before it ships.\nBuilders enroll in one section of the course for 3 credits and give about 10 hours a week. Professor Murff advises all three product teams, with a sprint review every two weeks.",
+    "section": "Foundry Products",
+    "text": "Foundry Products\nFoundry Products teams build the Foundry’s own products, the ones it will run for years: the Learning Harness, the Foundry’s client delivery harness, and the AI Foundry website and app. Each product has a team of three: a Product Manager, who is a second-year MBA, and two Associate Product Managers, who are undergraduate juniors or seniors. Everyone on the team builds. The Product Manager also has the final say on sprint priorities and reviews work before it ships.\nProduct team members enroll in one section of the course for 3 credits and give about 10 hours a week. Professor Murff advises all three product teams, with a sprint review every two weeks.",
     "crumbs": [
       "The AI Foundry",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Constitution and Operating Model</span>"
