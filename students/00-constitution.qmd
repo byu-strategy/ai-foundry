@@ -172,7 +172,7 @@ for 6 credits in all. Your role comes from your program, not your section:
 
 Foundry Products teams build the Foundry's own products, the ones it will run for years: the Learning Harness,
 the Foundry's client delivery harness, and the AI Foundry website and app. Each product has a team
-of three: a Senior Product Manager, who is a second-year MBA, and two Associate Product Managers, who are
+of three: a Senior Product Manager, who is a second-year MBA, and two Product Managers, who are
 undergraduate juniors or seniors. Everyone on the team builds. The Senior Product Manager also has the
 final say on sprint priorities and reviews work before it ships.
 
