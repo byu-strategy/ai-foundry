@@ -48,15 +48,6 @@ gradual transition from the Project Advisor. Early on, your Project Advisor may 
 meetings with the Engagement Lead alongside. As the Engagement Lead demonstrates they are ready,
 they begin to lead meetings, and the Project Advisor continues to join calls where helpful.
 
-### Two projects {#two-projects}
-
-Every team runs two projects at once: an outside client engagement and a Foundry product. Each has
-stakeholders who depend on you, and the Foundry products will have customers of their own. Treat
-both stakeholders as clients; everything on this page applies to each.
-
-There are three Foundry products, and two teams work on each one. Client work rises and falls
-from week to week, so when one team's client needs more of its time, the other team steps up.
-
 ## The engagement, start to finish {#engagement}
 
 ### The first week {#first-week}
@@ -90,7 +81,7 @@ Send the summary the same day.
 
 ### Every week {#every-week}
 
-- **Plan together.** Plan each sprint together, across both projects.
+- **Plan together.** Plan each sprint together.
 - **Meet your Project Advisor** on Thursday, and bring the actual work.
 - **The client call.** Send the agenda at least one business day ahead. Finish what you promised
   for the call, or tell the client about a slip before it. Send a summary the same day:
