@@ -179,6 +179,18 @@ final say on sprint priorities and reviews work before it ships.
 Product team members enroll in one section of the course for 3 credits and give about 10 hours a week.
 Professor Murff advises all three product teams, with a sprint review every two weeks.
 
+## Foundry Ventures
+
+Founders build a company of their own alongside other student founders. They enroll in STRAT 477R
+for 3.0 to 6.0 credit hours and give 10 to 20 hours a week, and Craig Clawson mentors them, with a
+sprint review every two weeks. Their company stays theirs: the Foundry takes no ownership in it.
+
+## Foundry Internships
+
+Interns work at a company while enrolled in STRAT 477R, for 3.0 to 6.0 credit hours and 10 to 20
+hours a week. They bring an internship they have found, or ask to be matched with one of the
+Foundry's partner companies. Craig Clawson mentors every intern, with a check-in every two weeks.
+
 ## Foundry leadership
 
 Three paid leadership roles advance Foundry priorities with Professor Murff. They are filled
