@@ -129,6 +129,18 @@ The AI Foundry is a consultancy and a product studio, with a research lab planne
 Each faculty member owns a portfolio of clients end to end, from finding them to delivering the
 work, and advises the teams that serve them. The Foundry grows by adding faculty.
 
+## The weekly schedule
+
+Everyone in the Foundry attends both class days, Tuesday and Thursday from 9:30 to 10:45 AM.
+
+- **Tuesday class.** AI news and announcements, one team's engagement report or demo, and a
+  faculty or guest lecture. The last 25 minutes are mentorship: Professor Murff reviews Foundry
+  Products teams in turn, and Craig Clawson meets with founders and interns.
+- **Thursday studio.** Five minutes of announcements, then everyone works in the room. Faculty move
+  from team to team and pull each team out for its review: a 25-minute deep dive every week for
+  Foundry Consulting teams, and reviews every two weeks for the others. Faculty come to you at
+  different times, so stay in the room.
+
 ## Foundry Consulting
 
 A Foundry Consulting team is two people: an Engagement Lead, who is a second-year MBA, and an
