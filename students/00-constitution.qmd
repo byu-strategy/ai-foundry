@@ -218,7 +218,8 @@ the weekly meeting:
 
 - **Student Managing Director:** leads Thursday Leadership Lab and sets the leadership team's weekly
   priorities.
-- **Director of Partnerships:** the pipeline of clients and internship host companies.
+- **Director of Partnerships:** finds organizations that could become clients or internship hosts and
+  introduces them to faculty.
 - **Director of Operations and Finance:** engagement letters through paid invoice; the budget and
   grant payouts.
 - **Director of Delivery Quality:** a call with each client three weeks into the engagement, the client feedback survey, and best

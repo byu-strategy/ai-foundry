@@ -32,26 +32,28 @@ Each description gives the role's mandate, its typical tasks, the deliverables t
 
 ## Director of Partnerships
 
-**Mandate.** Keep the Foundry supplied with good clients for its teams and enough companies to host its undergraduate interns. Find and introduce prospective clients and internship hosts; faculty decide which to take on.
+**Mandate.** Open doors for the Foundry. Find organizations that could become clients or host Foundry interns, introduce them to faculty, and keep each conversation moving until faculty decide whether the Foundry takes it on.
 
 **Typical tasks.**
 
-- Keep a list of prospective clients and the people who referred them
-- Hold first conversations to learn what each organization needs, and write a short brief
-- Introduce good fits to Professor Murff, who scopes and signs every engagement
-- Help line up each team's next client before its current engagement ends, so no team sits idle
-- Find companies willing to host the Foundry's undergraduate Product Manager interns (10 places) before each semester, and share them with Craig Clawson, who mentors the interns
+- Keep a list of organizations that could become clients or internship hosts, and who referred each one
+- Reach out to promising organizations and hold a short first conversation to learn what they need
+- Introduce each good fit to faculty with a short brief, and arrange the first meeting
+- Join that meeting, which faculty lead, and handle the follow-up they ask for
+- Help faculty line up each team's next client before its current engagement ends, so no team sits idle
+- Find companies willing to host the Foundry's undergraduate Product Manager interns (10 places) before each semester, and introduce them to Craig Clawson, who mentors the interns
 
 **Deliverables.**
 
 - A prospect list (organization, contact, need, referral source, status), updated weekly
-- A one-page brief on each prospect you introduce: who they are, what they need, and why the Foundry fits
+- A one-page brief with each introduction to faculty: who they are, what they need, and why the Foundry fits
 - A list of confirmed internship host companies before each semester starts
 - A short pipeline report at Strategy Leadership Lab each month
 
 **KPIs.**
 
-- Engagements signed from prospects you introduced
+- First meetings arranged between faculty and prospective clients or hosts
+- Engagements signed from organizations you introduced
 - Internship host companies confirmed against the 10 places
 
 ## Director of Operations and Finance
