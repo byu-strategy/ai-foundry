@@ -23,7 +23,7 @@ Clients who hire the AI Foundry expect professional-level work.
 ## Your team {#team}
 
 Each client team has three people: a Faculty Engagement Advisor (Professor Murff or Professor
-Toborg), an MBA Engagement Manager and an undergraduate Forward Deployed Engineer. Top-tier consulting firms staff
+Toborg), an MBA Senior Product Manager (External) and an undergraduate Forward Deployed Engineer. Top-tier consulting firms staff
 engagements this way because the structure supports coaching, mentorship and growth at every
 level. To deliver excellent work consistently, the Foundry operates the same way.
 
@@ -34,18 +34,18 @@ in the last 35 minutes of class, meet at other times as needed, and frequently j
 | Role | Who | What they own |
 |---|---|---|
 | **Faculty Engagement Advisor** | Professor Murff or Professor Toborg | The client relationship: finding the client, the scope and the fee. Answers to the client for the result. Works through problems with the team, reviews deliverables, meets with the team every Thursday, and joins client calls |
-| **Engagement Manager** | A second-year MBA | Everything a Forward Deployed Engineer does, plus: the client's main day-to-day contact, the final say on sprint priorities when the two of you disagree, and a review of the team's work before it goes to the Engagement Advisor and the client. Answers to the Engagement Advisor for the result |
+| **Senior Product Manager (External)** | A second-year MBA | Everything a Forward Deployed Engineer does, plus: the client's main day-to-day contact, the final say on sprint priorities when the two of you disagree, and a review of the team's work before it goes to the Engagement Advisor and the client. Answers to the Engagement Advisor for the result |
 | **Forward Deployed Engineer** | An undergraduate junior or senior | Owns workstreams end to end, talks with the client, and presents their own work |
 
 Because AI lets everyone build, both students build and consult: each of you owns workstreams from
-build to demo, talks with the client directly, and presents your own work. The Engagement Manager's
-coordination is added to their build work. Both the Engagement Manager and the Forward Deployed Engineer spend
+build to demo, talks with the client directly, and presents your own work. The Senior Product Manager's
+coordination is added to their build work. Both the Senior Product Manager and the Forward Deployed Engineer spend
 **20 hours a week** on the team's work.
 
 **Leading client engagements.** In a consulting firm, the engagement manager has typically been an
-associate first. Most Engagement Managers in the Foundry have not, so taking the lead may be a
+associate first. Most Senior Product Managers in the Foundry have not, so taking the lead may be a
 gradual transition from the Engagement Advisor. Early on, your Engagement Advisor may lead client
-meetings with the Engagement Manager alongside. As the Engagement Manager demonstrates they are ready,
+meetings with the Senior Product Manager alongside. As the Senior Product Manager demonstrates they are ready,
 they begin to lead meetings, and the Engagement Advisor continues to join calls where helpful.
 
 ## The engagement, start to finish {#engagement}
