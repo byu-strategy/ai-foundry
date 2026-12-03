@@ -22,19 +22,19 @@ Clients who hire the AI Foundry expect professional-level work.
 
 ## Your team {#team}
 
-Each client team has three people: a Faculty Project Advisor (Professor Murff or Professor
+Each client team has three people: a Faculty Engagement Advisor (Professor Murff or Professor
 Toborg), an MBA Engagement Manager and an undergraduate Forward Deployed Engineer. Top-tier consulting firms staff
 engagements this way because the structure supports coaching, mentorship and growth at every
 level. To deliver excellent work consistently, the Foundry operates the same way.
 
-Your Project Advisor works closely with your team: solving problems with you and reviewing
+Your Engagement Advisor works closely with your team: solving problems with you and reviewing
 deliverables before they reach the client. They meet with each team for 25 minutes in the
 Thursday 9:30 to 10:45 slot, meet at other times as needed, and frequently join client calls.
 
 | Role | Who | What they own |
 |---|---|---|
-| **Faculty Project Advisor** | Professor Murff or Professor Toborg | The client relationship: finding the client, the scope and the fee. Answers to the client for the result. Works through problems with the team, reviews deliverables, meets with the team every Thursday, and joins client calls |
-| **Engagement Manager** | A second-year MBA | Everything a Forward Deployed Engineer does, plus: the client's main day-to-day contact, the final say on sprint priorities when the two of you disagree, and a review of the team's work before it goes to the Project Advisor and the client. Answers to the Project Advisor for the result |
+| **Faculty Engagement Advisor** | Professor Murff or Professor Toborg | The client relationship: finding the client, the scope and the fee. Answers to the client for the result. Works through problems with the team, reviews deliverables, meets with the team every Thursday, and joins client calls |
+| **Engagement Manager** | A second-year MBA | Everything a Forward Deployed Engineer does, plus: the client's main day-to-day contact, the final say on sprint priorities when the two of you disagree, and a review of the team's work before it goes to the Engagement Advisor and the client. Answers to the Engagement Advisor for the result |
 | **Forward Deployed Engineer** | An undergraduate junior or senior | Owns workstreams end to end, talks with the client, and presents their own work |
 
 Because AI lets everyone build, both students build and consult: each of you owns workstreams from
@@ -44,9 +44,9 @@ coordination is added to their build work. Both the Engagement Manager and the F
 
 **Leading client engagements.** In a consulting firm, the engagement manager has typically been an
 associate first. Most Engagement Managers in the Foundry have not, so taking the lead may be a
-gradual transition from the Project Advisor. Early on, your Project Advisor may lead client
+gradual transition from the Engagement Advisor. Early on, your Engagement Advisor may lead client
 meetings with the Engagement Manager alongside. As the Engagement Manager demonstrates they are ready,
-they begin to lead meetings, and the Project Advisor continues to join calls where helpful.
+they begin to lead meetings, and the Engagement Advisor continues to join calls where helpful.
 
 ## The engagement, start to finish {#engagement}
 
@@ -64,9 +64,9 @@ The first week sets the pace for the engagement. Access is the most common early
 - Names of the people you should talk to, beyond your main contact
 
 Follow up on anything missing after two business days. If access is still blocked after that,
-raise it with your Project Advisor.
+raise it with your Engagement Advisor.
 
-**Before you touch client data,** work with your Project Advisor to understand the client's
+**Before you touch client data,** work with your Engagement Advisor to understand the client's
 requirements for AI use and data security.
 
 **The kickoff call.** Come with an agenda, and leave
@@ -82,12 +82,12 @@ Send the summary the same day.
 ### Every week {#every-week}
 
 - **Plan together.** Plan each sprint together.
-- **Meet your Project Advisor** on Thursday, and bring the actual work.
+- **Meet your Engagement Advisor** on Thursday, and bring the actual work.
 - **The client call.** Send the agenda at least one business day ahead. Finish what you promised
   for the call, or tell the client about a slip before it. Send a summary the same day:
   decisions, actions, owners and dates.
 - **Demo** your work every week.
-- **Raise risks and blockers** to your Project Advisor the same day you see them.
+- **Raise risks and blockers** to your Engagement Advisor the same day you see them.
 
 ### Roll-off {#roll-off}
 
@@ -101,7 +101,7 @@ When the engagement ends, the client should be able to run what you built withou
 
 ### The Consultant diamond {#diamond}
 
-Your clients, your teammate and your Project Advisor rate you on the four axes of the Consultant
+Your clients, your teammate and your Engagement Advisor rate you on the four axes of the Consultant
 diamond through a survey in the app, at the midpoint and at the end of each engagement. For each
 behavior below, they say how often you do it, from Rarely to Always.
 
@@ -125,7 +125,7 @@ session.
 
 - [ ] Asked for access on day one
 - [ ] Followed up on missing access after two business days
-- [ ] Understood the client's requirements for AI use and data security, with your Project Advisor
+- [ ] Understood the client's requirements for AI use and data security, with your Engagement Advisor
 - [ ] Left the kickoff with answers to the four questions, and sent the summary the same day
 - [ ] Started a running log of the client's answers
 
@@ -133,7 +133,7 @@ session.
 
 - [ ] Worked 20 hours
 - [ ] Replied to client messages the day they arrived (next day if after 10 PM)
-- [ ] Met your Project Advisor on Thursday with the actual work
+- [ ] Met your Engagement Advisor on Thursday with the actual work
 - [ ] Demoed your work
 - [ ] Raised every risk and blocker the day you saw it
 

@@ -151,17 +151,17 @@ last review before the client sees it. The client relationship itself belongs to
 Advisor.
 
 A client team works on one client engagement and nothing else. Keeping client teams busy with
-good client work is the Project Advisor's job.
+good client work is the Engagement Advisor's job.
 
-Each team has a Project Advisor, a faculty member who finds the client, sets the scope and fee,
+Each team has an Engagement Advisor, a faculty member who finds the client, sets the scope and fee,
 meets with the team every week for sprint review and planning, and holds the standard of the
 work. The [Engagement Success
 Guide](13-engagement-success-guide.qmd) sets out what clients expect and how a team works.
 
 What this means in practice:
 
-- **Who answers for what.** The Project Advisor answers to the client. The Engagement
-  Lead answers to the Project Advisor for the result. Each team member answers for their own
+- **Who answers for what.** The Engagement Advisor answers to the client. The Engagement
+  Lead answers to the Engagement Advisor for the result. Each team member answers for their own
   work.
 - **Direct feedback.** Teammates give feedback to each other first, in both directions.
 - **Escalation.** When an issue cannot be resolved within the team, bring it to your Project
