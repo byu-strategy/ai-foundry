@@ -207,31 +207,35 @@ internships and 10 places for interns who bring their own. Craig Clawson mentors
 
 ## Foundry leadership
 
-Three leadership roles advance Foundry priorities with Professor Murff, the Faculty Managing
-Director. They are filled from
-second-year MBAs on any team, who ask to be considered when they apply. Leadership roles are not
-paid: every leader must enroll in Strategy Leadership Lab (STRAT 490R-003, 1.5 credit hours, Thursdays 11:00 AM to 12:15 PM), which Professor Murff teaches.
-Directors give up to 5 hours a week in addition to their Builder role:
+Nine leadership roles run the Foundry with Professor Murff, the Faculty Managing Director. They are
+filled from second-year MBAs on any team, who ask to be considered when they apply. Leadership roles
+are not paid: every leader must enroll in Strategy Leadership Lab (STRAT 490R-003, 1.5 credit hours,
+Thursdays 11:00 AM to 12:15 PM), which Professor Murff teaches. Leaders give up to 5 hours a week in
+addition to their Builder role.
 
-- **Student Managing Director:** leads the student leadership team: runs its Thursday meeting and
-  sets its weekly priorities. Also runs client operations and keeps the Foundry's records. Reports to
-  Professor Murff.
-- **Director of Grants and Fundraising:** grants and donor support, with the Marriott School's
-  advancement office.
-- **Director of Marketing and Events:** the newsletter, the Foundry's brand voice, recruiting, and
-  events.
+The structure is flat. All nine report to Professor Murff, and the Student Managing Director leads
+the weekly meeting:
 
-The leadership team meets every Thursday from 11:00 AM to 12:15 PM, during the Strategy Program
-All Hands Leadership Meeting. Professor Murff joins in person when he can.
+- **Student Managing Director:** leads Thursday Leadership Lab and sets the leadership team's weekly
+  priorities.
+- **Director of Partnerships:** the pipeline of clients and internship host companies.
+- **Director of Operations and Finance:** engagement letters through paid invoice; the budget and
+  grant payouts.
+- **Director of Delivery Quality:** week-3 client check-ins, client feedback surveys, and delivery
+  templates.
+- **Director of Grants and Fundraising:** all money not from clients: grants, donors and sponsors.
+- **Director of Alumni and Advisory Board:** those relationships. Money asks go to Grants and
+  Fundraising, and client referrals go to Partnerships.
+- **Director of Recruiting and Onboarding:** who applies, who gets in, and getting them productive.
+- **Director of Marketing:** channels and content: the newsletter, LinkedIn and case studies.
+- **Director of Events:** everything in person: the hackathon, speakers, information sessions and the
+  case competition.
 
-Six Head roles, about 1 to 2 hours a week each, sit under the directors, so every
-second-year MBA can own part of how the Foundry runs. Each has a deliverable for the semester, set
-by the leader it reports to:
-
-- **Under the Student Managing Director:** Head of Client Operations and Head of Delivery Quality.
-- **Under the Director of Grants and Fundraising:** Head of Alumni and Advisory Board and Head of
-  Partnerships.
-- **Under the Director of Marketing and Events:** Head of Events and Head of Recruiting.
+Every cross-team project has one owner, the director whose role matches its main output, and the
+other directors contribute. A case competition, for example, belongs to the Director of Events, with
+Partnerships finding the company that supplies the case, Alumni and Advisory Board finding judges,
+Grants and Fundraising finding sponsors, Operations and Finance running the budget, Marketing
+promoting it, and Recruiting and Onboarding turning participants into applicants.
 
 Applicants rank up to three leadership roles when they apply.
 
