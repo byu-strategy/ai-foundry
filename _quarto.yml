@@ -15,6 +15,7 @@ book:
     - part: The AI Foundry
       chapters:
         - students/00-constitution.qmd
+        - students/15-leadership-roles.qmd
         - students/00-client-selection.qmd
         - students/06-builder-and-consultant.qmd
         - students/07-resources.qmd

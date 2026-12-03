@@ -221,8 +221,8 @@ the weekly meeting:
 - **Director of Partnerships:** the pipeline of clients and internship host companies.
 - **Director of Operations and Finance:** engagement letters through paid invoice; the budget and
   grant payouts.
-- **Director of Delivery Quality:** week-3 client check-ins, client feedback surveys, and delivery
-  templates.
+- **Director of Delivery Quality:** a call with each client three weeks into the engagement, the client feedback survey, and best
+  practices shared with faculty.
 - **Director of Member Experience:** member interviews and surveys during the semester, peer
   feedback, culture and gear: how members find the Foundry, the counterpart to Delivery Quality for
   clients.
@@ -239,7 +239,8 @@ other directors contribute. A case competition, for example, belongs to the Dire
 Partnerships finding the company that supplies the case, Alumni Relations finding judges and
 sponsors, Operations and Finance running the budget, Brand and Marketing promoting it, and Recruiting and Onboarding turning participants into applicants.
 
-Applicants rank up to three leadership roles when they apply.
+Each role has a job description (mandate, typical activities, deliverables and KPIs) in
+[Foundry leadership roles](15-leadership-roles.qmd). Applicants rank up to three leadership roles when they apply.
 
 ## The Ask First feedback culture
 
