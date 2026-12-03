@@ -133,11 +133,13 @@ work, and advises the teams that serve them. The Foundry grows by adding faculty
 
 Everyone in the Foundry attends both class days, Tuesday and Thursday from 9:30 to 10:45 AM.
 
-- **Tuesday class.** The full 75 minutes: AI news and announcements, one team's engagement report
-  or demo, and a faculty or guest lecture.
-- **Thursday studio.** Five minutes of announcements, then everyone works in the room. Professor
-  Murff and Professor Toborg move from team to team and pull each Foundry Consulting team out for
-  its 25-minute weekly deep dive. Faculty come to you at different times, so stay in the room.
+Both days follow the same plan:
+
+- **AI news and announcements**, 10 minutes.
+- **A faculty or guest lecture**, 30 minutes.
+- **Student reports, student demos and/or faculty deep dives with teams**, 35 minutes. When no
+  report or demo is scheduled, Professor Murff and Professor Toborg use the time for each Foundry
+  Consulting team's weekly deep dive. Faculty come to you at different times, so stay in the room.
 - **Outside class.** Professor Murff holds a weekly hour for Foundry Products sprint reviews, each
   team every two weeks. Craig Clawson checks in with founders and interns every two weeks.
 

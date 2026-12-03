@@ -28,8 +28,8 @@ engagements this way because the structure supports coaching, mentorship and gro
 level. To deliver excellent work consistently, the Foundry operates the same way.
 
 Your Engagement Advisor works closely with your team: solving problems with you and reviewing
-deliverables before they reach the client. They meet with each team for 25 minutes in the
-Thursday 9:30 to 10:45 slot, meet at other times as needed, and frequently join client calls.
+deliverables before they reach the client. They meet with each team every week for a deep dive
+in the last 35 minutes of class, meet at other times as needed, and frequently join client calls.
 
 | Role | Who | What they own |
 |---|---|---|
@@ -82,7 +82,7 @@ Send the summary the same day.
 ### Every week {#every-week}
 
 - **Plan together.** Plan each sprint together.
-- **Meet your Engagement Advisor** on Thursday, and bring the actual work.
+- **Meet your Engagement Advisor** for your weekly deep dive in class, and bring the actual work.
 - **The client call.** Send the agenda at least one business day ahead. Finish what you promised
   for the call, or tell the client about a slip before it. Send a summary the same day:
   decisions, actions, owners and dates.
@@ -133,7 +133,7 @@ session.
 
 - [ ] Worked 20 hours
 - [ ] Replied to client messages the day they arrived (next day if after 10 PM)
-- [ ] Met your Engagement Advisor on Thursday with the actual work
+- [ ] Had your weekly deep dive with your Engagement Advisor, with the actual work
 - [ ] Demoed your work
 - [ ] Raised every risk and blocker the day you saw it
 
