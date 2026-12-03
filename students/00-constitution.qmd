@@ -140,7 +140,8 @@ Both days follow the same plan:
 - **Student reports, student demos and/or faculty deep dives with teams**, 35 minutes. When no
   report or demo is scheduled, Professor Murff and Professor Toborg use the time for each Foundry
   Consulting team's weekly deep dive. Faculty come to you at different times, so stay in the room.
-- **Outside class.** Professor Murff holds a weekly hour for Foundry Products sprint reviews, each
+
+**Outside class.** Professor Murff holds a weekly hour for Foundry Products sprint reviews, each
   team every two weeks. Craig Clawson checks in with founders and interns every two weeks.
 
 ## Foundry Consulting
