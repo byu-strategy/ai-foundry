@@ -136,7 +136,8 @@ Each description gives the role's mandate, its typical tasks, the deliverables t
 **Typical tasks.**
 
 - Keep the alumni list current: where each person works now and how to reach them
-- Help prepare advisory board meetings (scheduling, agenda and materials, with Professor Murff) and track the follow-ups
+- Work with the advisory board chair to fill open board seats, and help make sure the board meets its commitments (meetings held, member commitments kept)
+- Help prepare advisory board meetings (scheduling, agenda and materials, with Professor Murff and the board chair) and track the follow-ups
 - Look for grants the Foundry could apply for, keep a calendar of their deadlines, and draft applications for Professor Murff to review
 - Make sure everyone who gives is thanked promptly
 - Pass client referrals from alumni or board members to the Director of Partnerships
@@ -144,13 +145,14 @@ Each description gives the role's mandate, its typical tasks, the deliverables t
 **Deliverables.**
 
 - An alumni list (name, year, employer, contact), updated each semester
+- A board roster (members, open seats, each member's commitments and whether they are met), kept with the board chair and updated each semester
 - Advisory board meeting materials, ready one week before each meeting, and a list of follow-ups after it
 - A grant calendar (opportunity, amount, deadline, status), updated monthly
 - Thank-you notes to every donor within a week of a gift
 
 **KPIs.**
 
-- Active advisory board members
+- Advisory board seats filled, and board commitments met
 - Grant applications submitted, and money raised beyond client fees
 
 ## Director of Recruiting and Onboarding
