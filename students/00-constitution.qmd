@@ -239,7 +239,7 @@ other directors contribute. A case competition, for example, belongs to the Dire
 Partnerships finding the company that supplies the case, Alumni Relations finding judges and
 sponsors, Operations and Finance running the budget, Brand and Marketing promoting it, and Recruiting and Onboarding turning participants into applicants.
 
-Each role has a job description (mandate, typical activities, deliverables and KPIs) in
+Each role has a job description (mandate, typical tasks, deliverables and KPIs) in
 [Foundry leadership roles](15-leadership-roles.qmd). Applicants rank up to three leadership roles when they apply.
 
 ## The Ask First feedback culture

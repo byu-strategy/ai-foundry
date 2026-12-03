@@ -4,13 +4,19 @@ title: "Foundry leadership roles"
 
 Nine second-year MBAs lead the Foundry with Professor Murff, the Faculty Director, in addition to their Builder role. Every leader enrolls in Strategy Leadership Lab (STRAT 490R-003, 1.5 credit hours, Thursdays 11:00 AM to 12:15 PM) and gives up to 5 hours a week. The structure is flat: all nine report to Professor Murff, and the Student Managing Director leads the weekly meeting. Directors organize, gather, document and share; faculty make the decisions.
 
-Each description below gives the role's mandate, its typical activities, the deliverables the director owes, and the KPIs (key performance indicators) the director reports at Strategy Leadership Lab. Every cross-team project has one owner, the director whose role matches its main output, and the others contribute.
+Each description gives the role's mandate, its typical tasks, the deliverables the director owes, and the KPIs (key performance indicators) the director reports at Strategy Leadership Lab. Every cross-team project has one owner, the director whose role matches its main output, and the others contribute.
 
 ## Student Managing Director
 
-**Mandate.** The leadership team works as one team and every director delivers what they owe. You run the weekly leadership meeting and keep the team focused on the few things that matter most each week.
+**Mandate.** Lead the leadership team as one team, and make sure every director delivers what they owe. Run the weekly leadership meeting and keep the team focused on the few things that matter most each week.
 
-**Typical activities.** Before each Thursday's Strategy Leadership Lab, you collect updates from the directors and send the agenda. In the meeting, you keep the team to its priorities and note who owns each next step. When a project needs several directors, you help agree who owns it (the director whose role matches its main output) and who contributes. Each week, you meet with Professor Murff to share what is on track, what is slipping, and where directors need help. At the end of each semester, you gather the directors' reports into one summary.
+**Typical tasks.**
+
+- Collect updates from the directors and send the agenda before each Thursday's Strategy Leadership Lab
+- Keep the meeting to the team's priorities and note who owns each next step
+- Help agree who owns a project that needs several directors (the director whose role matches its main output) and who contributes
+- Meet with Professor Murff each week to share what is on track, what is slipping, and where directors need help
+- Gather the directors' reports into one summary at the end of each semester
 
 **Deliverables.**
 
@@ -26,9 +32,15 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Partnerships
 
-**Mandate.** The Foundry always has good clients ready for its teams, and enough companies to host its undergraduate interns. You find and introduce prospective clients and internship hosts; faculty decide which to take on.
+**Mandate.** Keep the Foundry supplied with good clients for its teams and enough companies to host its undergraduate interns. Find and introduce prospective clients and internship hosts; faculty decide which to take on.
 
-**Typical activities.** Through the semester, you keep a list of prospective clients and the people who referred them. You hold first conversations to learn what each organization needs, write a short brief, and introduce good fits to Professor Murff, who scopes and signs every engagement. Before each team's engagement ends, you help line up its next client so no team sits idle. Before each semester, you find companies willing to host the Foundry's undergraduate Product Manager interns (10 places) and share them with Craig Clawson, who mentors the interns.
+**Typical tasks.**
+
+- Keep a list of prospective clients and the people who referred them
+- Hold first conversations to learn what each organization needs, and write a short brief
+- Introduce good fits to Professor Murff, who scopes and signs every engagement
+- Help line up each team's next client before its current engagement ends, so no team sits idle
+- Find companies willing to host the Foundry's undergraduate Product Manager interns (10 places) before each semester, and share them with Craig Clawson, who mentors the interns
 
 **Deliverables.**
 
@@ -44,9 +56,16 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Operations and Finance
 
-**Mandate.** Every engagement's paperwork and money move on time, from engagement letter to paid invoice, and the Foundry's budget is always current. You track and follow up; Professor Murff signs for BYU and approves spending.
+**Mandate.** Keep every engagement's paperwork and payments moving on time, from engagement letter to paid invoice, and keep the Foundry's budget current. Track and follow up; Professor Murff signs for BYU and approves spending.
 
-**Typical activities.** When an engagement letter goes out, you track it until the client signs and completes billing setup in the client portal (the page where clients sign and enter billing details). Each month, you check that every active client has been invoiced, and you follow up on invoices not paid within 30 days. You keep the Foundry's budget: client fees in, and spending on grants, gear and events out. You work with the Director of Member Experience on gear orders. At the end of each semester, you prepare the list of student grant payouts for Professor Murff to approve.
+**Typical tasks.**
+
+- Track each engagement letter from the day it goes out until the client signs and completes billing setup in the client portal (the page where clients sign and enter billing details)
+- Check each month that every active client has been invoiced
+- Follow up on invoices not paid within 30 days
+- Keep the Foundry's budget: client fees in, and spending on grants, gear and events out
+- Order gear with the Director of Member Experience
+- Prepare the list of student grant payouts at the end of each semester, for Professor Murff to approve
 
 **Deliverables.**
 
@@ -62,9 +81,15 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Delivery Quality
 
-**Mandate.** Every client finishes their engagement satisfied and would hire the Foundry again. You help catch problems while there is still time to fix them. You also document best practices and share them with faculty and student leadership.
+**Mandate.** Make sure every client finishes their engagement satisfied and would hire the Foundry again. Help catch problems while there is still time to fix them, and document best practices and share them with faculty and student leadership.
 
-**Typical activities.** At each kickoff, you check with the team that they have a written scope (what the team will deliver, and by when) and a plan for weekly status updates to the client. Three weeks into every engagement, you call the client to ask how it is going, and you let the team's Faculty Engagement Advisor know about anything at risk the same day. Each month, you send the client feedback survey and share the results at Strategy Leadership Lab. At the end of each semester, you gather what the teams learned and suggest updates to the delivery templates.
+**Typical tasks.**
+
+- Check at each kickoff that the team has a written scope (what the team will deliver, and by when) and a plan for weekly status updates to the client
+- Call each client three weeks into the engagement to ask how it is going
+- Let the team's Faculty Engagement Advisor know about anything at risk the same day
+- Send the client feedback survey each month and share the results at Strategy Leadership Lab
+- Gather what the teams learned at the end of each semester and suggest updates to the delivery templates
 
 **Deliverables.**
 
@@ -80,9 +105,14 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Member Experience
 
-**Mandate.** Every member has a good experience in the Foundry and wants to come back. You listen to members, find out what is and isn't working, and share it with faculty and student leadership. You are the members' counterpart to the Director of Delivery Quality.
+**Mandate.** Make sure every member has a good experience in the Foundry and wants to come back. Listen to members, find out what is and isn't working, and share it with faculty and student leadership. This role is the members' counterpart to the Director of Delivery Quality.
 
-**Typical activities.** In the first half of each semester, you hold a short one-on-one conversation with every member about how the Foundry is going for them. At mid-semester, you send a short member survey and share the results. You remind members when the course's peer feedback surveys are due; you do not see individual peer feedback or grades. You help with the things that make the Foundry feel like one team: gear (ordered with the Director of Operations and Finance) and occasional team gatherings (with the Director of Events).
+**Typical tasks.**
+
+- Hold a short one-on-one conversation with every member in the first half of each semester about how the Foundry is going for them
+- Send a short member survey at mid-semester and share the results
+- Remind members when the course's peer feedback surveys are due (you do not see individual peer feedback or grades)
+- Help with what makes the Foundry feel like one team: gear (ordered with the Director of Operations and Finance) and occasional team gatherings (with the Director of Events)
 
 **Deliverables.**
 
@@ -99,9 +129,15 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Alumni Relations
 
-**Mandate.** Foundry alumni and the advisory board stay close to the Foundry, and the Foundry has the support it needs beyond client fees. You keep these relationships active and organized. Professor Murff makes or approves every request for money.
+**Mandate.** Keep Foundry alumni and the advisory board close to the Foundry, and build support for the Foundry beyond client fees. Professor Murff makes or approves every request for money.
 
-**Typical activities.** You keep an alumni list current: where each person works now and how to reach them. You help prepare advisory board meetings (scheduling, agenda and materials, with Professor Murff) and track any follow-ups. You look for grants the Foundry could apply for, keep a calendar of their deadlines, and draft applications for Professor Murff to review. When someone gives, you make sure they are thanked promptly. Client referrals from alumni or board members go to the Director of Partnerships.
+**Typical tasks.**
+
+- Keep the alumni list current: where each person works now and how to reach them
+- Help prepare advisory board meetings (scheduling, agenda and materials, with Professor Murff) and track the follow-ups
+- Look for grants the Foundry could apply for, keep a calendar of their deadlines, and draft applications for Professor Murff to review
+- Make sure everyone who gives is thanked promptly
+- Pass client referrals from alumni or board members to the Director of Partnerships
 
 **Deliverables.**
 
@@ -117,9 +153,13 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Recruiting and Onboarding
 
-**Mandate.** Strong students apply to the Foundry, and new members are productive from their first week. You run recruiting and onboarding; faculty review applications and decide who is admitted.
+**Mandate.** Attract strong applicants to the Foundry, and make new members productive from their first week. Faculty review applications and decide who is admitted.
 
-**Typical activities.** Before each application window, you plan recruiting with the Directors of Brand and Marketing and of Events: information sessions, class visits and posts. While applications are open, you answer applicants' questions and track how many have started and submitted. You do not review or score applications. After admissions, you welcome each new member and walk them through the first-week checklist: Slack, GitHub, the Foundry app, and their team.
+**Typical tasks.**
+
+- Plan recruiting before each application window with the Directors of Brand and Marketing and of Events: information sessions, class visits and posts
+- Answer applicants' questions while applications are open, and track how many have started and submitted (you do not review or score applications)
+- Welcome each new member after admissions and walk them through the first-week checklist: Slack, GitHub, the Foundry app, and their team
 
 **Deliverables.**
 
@@ -135,9 +175,15 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Brand and Marketing
 
-**Mandate.** The Foundry looks and sounds the same everywhere, and the right people hear about its work. You look after the brand standards and produce the Foundry's content. Professor Murff approves anything published in the Foundry's name.
+**Mandate.** Keep the Foundry's look and voice consistent everywhere, and make sure the right people hear about its work. Professor Murff approves anything published in the Foundry's name.
 
-**Typical activities.** You keep a content calendar for LinkedIn, the newsletter and the website. You write posts and newsletter issues and draft updates to the website for approval. When an engagement ends, you write a case study, published only with the client's written permission. You check that everything published follows the Foundry's brand standards and BYU's brand rules. You support recruiting and events with announcements.
+**Typical tasks.**
+
+- Keep a content calendar for LinkedIn, the newsletter and the website
+- Write posts and newsletter issues, and draft website updates for approval
+- Write a case study when an engagement ends, published only with the client's written permission
+- Check that everything published follows the Foundry's brand standards and BYU's brand rules
+- Announce recruiting and events
 
 **Deliverables.**
 
@@ -153,9 +199,14 @@ Each description below gives the role's mandate, its typical activities, the del
 
 ## Director of Events
 
-**Mandate.** The Foundry's in-person events run well and bring people closer to the Foundry. You plan and run every event; Professor Murff approves the calendar and budget.
+**Mandate.** Plan and run in-person events that bring people closer to the Foundry. Professor Murff approves the event calendar and budget.
 
-**Typical activities.** At the start of each semester, you draft an event calendar for approval: speakers, information sessions with the Director of Recruiting and Onboarding, and team gatherings with the Director of Member Experience. Every year, in the last week of February or the first week of March, you run the MBA case competition, with other directors contributing: Partnerships finds the company that supplies the case, Alumni Relations finds judges and sponsors, Operations and Finance runs the budget, Brand and Marketing promotes it, and Recruiting and Onboarding follows up with participants. You also run the hackathon when one is held. For each event, you book the room, handle the guests and logistics, and count attendance.
+**Typical tasks.**
+
+- Draft an event calendar for approval at the start of each semester: speakers, information sessions with the Director of Recruiting and Onboarding, and team gatherings with the Director of Member Experience
+- Run the MBA case competition every year, in the last week of February or the first week of March, with other directors contributing: Partnerships finds the company that supplies the case, Alumni Relations finds judges and sponsors, Operations and Finance runs the budget, Brand and Marketing promotes it, and Recruiting and Onboarding follows up with participants
+- Run the hackathon when one is held
+- Book the room, handle guests and logistics, and count attendance for each event
 
 **Deliverables.**
 
